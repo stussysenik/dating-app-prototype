@@ -31,6 +31,7 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
@@ -39,3 +40,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+# @generated expo skills start
+.agents/skills/expo-sqlite
+.claude/skills/expo-sqlite
+.grok/skills/expo-sqlite
+# @generated expo skills end
