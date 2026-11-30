@@ -30,3 +30,8 @@
 - Native smoke attempted: bundle compiled, but `agent-cli smoke --ios` failed at
   `boot-device` (simulator did not come up in 120s). Native runtime unverified;
   no green claimed.
+- 2026-11-30 — created the private remote `stussysenik/dating-app-prototype`,
+  committed the tree in four concern-scoped commits, and pushed `main`. Verified
+  with `git ls-remote origin refs/heads/main`: local and remote tips both
+  `6c033fa`. `.env` added to `.gitignore` before staging so no Turso token can
+  enter the repo.
